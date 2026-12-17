@@ -5,10 +5,10 @@
   "2026-11-21",
   "2026-12-17"
  ],
- "pulled": "2026-12-17T18:36:09.614870+00:00",
+ "pulled": "2026-12-17T18:36:52.608308+00:00",
  "views_asof": "2026-12-17",
  "views_note": "Clarity unavailable on 2026-12-17: views are from 2026-12-17",
- "generated": "2026-12-17T18:36:15.651719+00:00",
+ "generated": "2026-12-17T18:36:58.552981+00:00",
  "pages": [
   {
    "key": "college.legetty.com/meta3",
@@ -335,6 +335,24 @@
    "conversion_rate": 0.0
   },
   {
+   "key": "scholarshiphouse.com/home-404164",
+   "page": "scholarshiphouse.com/home-404164",
+   "group": "other",
+   "views": null,
+   "booked": 1,
+   "upcoming": 0,
+   "held": 1,
+   "showed": 1,
+   "noshow": 0,
+   "unmarked": 0,
+   "cancelled": 0,
+   "sales": 0,
+   "revenue": 0.0,
+   "booking_rate": null,
+   "show_rate": 1.0,
+   "conversion_rate": 0.0
+  },
+  {
    "key": "realestatecollegefundingsecrets.com/home-882828",
    "page": "realestatecollegefundingsecrets.com/home-882828",
    "group": "other",
@@ -357,18 +375,18 @@
    "page": "No landing page recorded (calendar link or blank)",
    "group": "none",
    "views": null,
-   "booked": 22,
+   "booked": 21,
    "upcoming": 0,
-   "held": 22,
-   "showed": 20,
+   "held": 21,
+   "showed": 19,
    "noshow": 0,
    "unmarked": 0,
    "cancelled": 2,
    "sales": 2,
    "revenue": 29994.0,
    "booking_rate": null,
-   "show_rate": 0.9091,
-   "conversion_rate": 0.1
+   "show_rate": 0.9048,
+   "conversion_rate": 0.1053
   }
  ],
  "bookings": [
@@ -3465,12 +3483,12 @@
   {
    "booked": "2026-12-08",
    "call": "2026-12-10",
-   "page": "none",
+   "page": "scholarshiphouse.com/home-404164",
    "status": "Showed",
    "sale": null,
    "revenue": 0.0,
    "ad": "",
-   "basis": "first touch"
+   "basis": "last touch"
   },
   {
    "booked": "2026-12-08",
@@ -7737,10 +7755,6 @@
   [
    "blank",
    20
-  ],
-  [
-   "scholarshiphouse.com/home-404164",
-   1
   ],
   [
    "bookings.collegefundingsecrets.com/widget/bookings/cfs-lance",
